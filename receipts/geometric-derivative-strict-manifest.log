@@ -1,0 +1,13 @@
+OrderedPartitions/GeometricDerivativePrecision.lean: OK
+OrderedPartitions/GeometricDerivativeRepair.lean: OK
+OrderedPartitions/GeometricEulerBernoulliSeries.lean: OK
+OrderedPartitions/GeometricMidpointBernoulli.lean: OK
+OrderedPartitions/GeometricMidpointOddSum.lean: OK
+OrderedPartitions/GeometricMidpointStrictLimit.lean: OK
+OrderedPartitions/GeometricOriginalRepair.lean: OK
+OrderedPartitions/GeometricPrintedStatement.lean: OK
+OrderedPartitions/GeometricUniformMidpointObstruction.lean: OK
+REPRODUCE.md: OK
+lake-manifest.json: OK
+lakefile.toml: OK
+lean-toolchain: OK

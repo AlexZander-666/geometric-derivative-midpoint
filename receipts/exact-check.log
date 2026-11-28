@@ -1,0 +1,1 @@
+All 32 exact derivative comparisons at n=4,8,...,128 give n*(D_n-J_(n+1)) < -2.

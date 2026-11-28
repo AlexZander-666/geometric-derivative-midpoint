@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this version of the technical note."
+title: "The derivative remainder for geometric polynomials in arXiv:2602.15718v2"
+authors:
+  - family-names: Zuo
+    given-names: Bowen
+    affiliation: East China University of Science and Technology
+version: 1.0.0
+date-released: 2026-11-28
+repository-code: https://github.com/AlexZander-666/geometric-derivative-midpoint
+type: generic

@@ -1,0 +1,86 @@
+ℹ [3550/3558] Built OrderedPartitions.GeometricUniformMidpointObstruction (2.4s)
+info: OrderedPartitions/GeometricUniformMidpointObstruction.lean:36:0: 'OrderedPartitions.GeometricUniform.phase_midpoint_four_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricUniformMidpointObstruction.lean:37:0: 'OrderedPartitions.GeometricUniform.no_moving_uniform_of_midpoint_subsequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3551/3558] Built OrderedPartitions.GeometricEulerBernoulliSeries (2.3s)
+info: OrderedPartitions/GeometricEulerBernoulliSeries.lean:52:0: 'OrderedPartitions.GeometricMidpoint.X_mul_eq_bernoulli_sub_rescale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricEulerBernoulliSeries.lean:53:0: 'OrderedPartitions.GeometricMidpoint.coeff_mul_factorial_of_mul_exp_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3552/3558] Built OrderedPartitions.GeometricDerivativeRepair (2.4s)
+info: OrderedPartitions/GeometricDerivativeRepair.lean:171:0: 'OrderedPartitions.GeometricMidpoint.uniformLittleO_two_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricDerivativeRepair.lean:172:0: 'OrderedPartitions.GeometricMidpoint.repairWindow_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricDerivativeRepair.lean:173:0: 'OrderedPartitions.GeometricMidpoint.repairEndpoint_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricDerivativeRepair.lean:174:0: 'OrderedPartitions.GeometricMidpoint.repairEndpoint_eventually_inside' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricDerivativeRepair.lean:175:0: 'OrderedPartitions.GeometricMidpoint.repairWindow_multiplier_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricDerivativeRepair.lean:176:0: 'OrderedPartitions.GeometricMidpoint.expanding_window_derivative_repair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3553/3558] Built OrderedPartitions.GeometricMidpointOddSum (2.8s)
+info: OrderedPartitions/GeometricMidpointOddSum.lean:73:0: 'OrderedPartitions.GeometricMidpoint.normalized_bernoulli_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricMidpointOddSum.lean:74:0: 'OrderedPartitions.GeometricMidpoint.midpoint_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricMidpointOddSum.lean:75:0: 'OrderedPartitions.GeometricMidpoint.midpoint_eq_odd_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricMidpointOddSum.lean:76:0: 'OrderedPartitions.GeometricMidpoint.midpoint_le_neg_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricMidpointOddSum.lean:77:0: 'OrderedPartitions.GeometricMidpoint.scaled_error_le_neg_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3554/3558] Built OrderedPartitions.GeometricMidpointBernoulli (2.1s)
+info: OrderedPartitions/GeometricMidpointBernoulli.lean:172:0: 'OrderedPartitions.GeometricMidpoint.coeff_geometricPolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricMidpointBernoulli.lean:173:0: 'OrderedPartitions.GeometricMidpoint.geometricPolynomial_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricMidpointBernoulli.lean:174:0: 'OrderedPartitions.GeometricMidpoint.derivative_eval_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricMidpointBernoulli.lean:175:0: 'OrderedPartitions.GeometricMidpoint.coeff_exp_sub_one_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricMidpointBernoulli.lean:176:0: 'OrderedPartitions.GeometricMidpoint.midpointSeries_mul_exp_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricMidpointBernoulli.lean:177:0: 'OrderedPartitions.GeometricMidpoint.eval_geometricPolynomial_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3555/3558] Built OrderedPartitions.GeometricDerivativePrecision (2.3s)
+info: OrderedPartitions/GeometricDerivativePrecision.lean:105:0: 'OrderedPartitions.GeometricMidpoint.midpoint_residual_le_neg_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricDerivativePrecision.lean:106:0: 'OrderedPartitions.GeometricMidpoint.theorem_five_printed_rate_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricDerivativePrecision.lean:107:0: 'OrderedPartitions.GeometricMidpoint.residual_from_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricDerivativePrecision.lean:108:0: 'OrderedPartitions.GeometricMidpoint.realMode_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricDerivativePrecision.lean:109:0: 'OrderedPartitions.GeometricMidpoint.midpoint_residual_of_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3556/3558] Built OrderedPartitions.GeometricPrintedStatement (1.9s)
+info: OrderedPartitions/GeometricPrintedStatement.lean:43:0: 'OrderedPartitions.GeometricMidpoint.cast_realMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricPrintedStatement.lean:44:0: 'OrderedPartitions.GeometricMidpoint.scaled_printedError' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricPrintedStatement.lean:45:0: 'OrderedPartitions.GeometricMidpoint.geometric_derivative_theorem_five_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3557/3558] Built OrderedPartitions.GeometricOriginalRepair (2.2s)
+info: OrderedPartitions/GeometricOriginalRepair.lean:33:0: 'OrderedPartitions.GeometricMidpoint.normalizedDerivative_eq_two_rows' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricOriginalRepair.lean:34:0: 'OrderedPartitions.GeometricMidpoint.original_corrected_expanding_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3558/3558] Built OrderedPartitions.GeometricMidpointStrictLimit (2.4s)
+info: OrderedPartitions/GeometricMidpointStrictLimit.lean:97:0: 'OrderedPartitions.GeometricMidpoint.scaled_printed_error_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricMidpointStrictLimit.lean:98:0: 'OrderedPartitions.GeometricMidpoint.scaled_printed_error_lt_neg_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricMidpointStrictLimit.lean:99:0: 'OrderedPartitions.GeometricMidpoint.tendsto_scaled_printed_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (3558 jobs).

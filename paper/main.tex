@@ -1,0 +1,207 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={The derivative remainder for geometric polynomials in arXiv:2602.15718v2},
+  pdfauthor={Bowen Zuo}
+}
+
+\title{The derivative remainder for geometric polynomials in
+  \texorpdfstring{\textnormal{arXiv:2602.15718v2}}{arXiv:2602.15718v2}}
+\author{Bowen Zuo\\\small East China University of Science and Technology}
+\date{27 November 2026\\\small Internal review copy}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The derivative remainder printed in Theorem~5 of arXiv:2602.15718v2
+fails to be \(o(n^{-1})\) at the midpoint \(t=-1/2\).
+An exact odd-integer series gives a subsequential obstruction.
+The value estimate in Theorem~4 yields a corrected derivative
+expansion on moving intervals and quantifies the obstruction at every
+interior point.
+\end{abstract}
+
+\section{Notation and the printed estimate}
+
+Write \(t\) for the polynomial variable and \(x\) for the exponential
+generating variable. Equations (1) and (2) of \cite{geometric} give
+\[
+  P_n(t)=\sum_{b=0}^n b!\,S(n,b)t^b,\qquad
+  \sum_{n\ge0}P_n(t)\frac{x^n}{n!}
+    =\frac{1}{1-t(e^x-1)} ,
+\]
+where \(S(n,b)\) are Stirling numbers of the second kind. The Stirling
+recurrence gives the following instance of equation (9) of \cite{geometric}:
+\begin{equation}
+  P_{n+1}(t)=t(1+t)P_n'(t)+tP_n(t).
+  \label{eq:recurrence}
+\end{equation}
+The prime differentiates with respect to \(t\). For \(-1<t<0\), put
+\[
+ \ell=\log\left|\frac{1+t}{t}\right|,\qquad
+ \lambda=\ell+i\pi,\qquad R=|\lambda|,\qquad
+ J_n(t)=\frac{\lambda^{n+1}+\overline{\lambda}^{\,n+1}}{R^{n+1}}.
+\]
+For \(n\ge1\), define
+\[
+  D_n(t)=\frac{t(1+t)^2P_n'(t)R^{n+2}}{n!\,n},
+  \qquad V_n(t)=\frac{(1+t)P_n(t)R^{n+1}}{n!}.
+\]
+Theorem~5 of \cite{geometric} asserts \(D_n-J_{n+1}=o(n^{-1})\)
+uniformly on \([w_n,-1-w_n]\) for some \(w_n\in(-1,0)\) tending
+to \(-1\). Every such interval sequence eventually contains \(-1/2\).
+The analysis here concerns the derivative remainder in that version.
+
+\section{An exact midpoint obstruction}
+
+Set \(t_*=-1/2\) and \(p_n=P_n(t_*)\). The midpoint generating
+function is \(2/(1+e^x)\). Its even part is \(1\), so \(p_n=0\)
+for positive even \(n\), and \eqref{eq:recurrence} gives
+\(P_n'(t_*)=-4p_{n+1}\) for these \(n\). In the convention \(B_1=-1/2\),
+\[
+ x\frac{2}{1+e^x}
+   =2\left(\frac{x}{e^x-1}-\frac{2x}{e^{2x}-1}\right)
+ \quad\Longrightarrow\quad
+ p_j=\frac{2(1-2^{j+1})B_{j+1}}{j+1}.
+\]
+Boyadzhiev records this midpoint identity for the same geometric
+polynomials \(\omega_j=P_j\) \cite[p.~1401, (2.26), and p.~1403, (3.10)]{boyadzhiev}.
+For \(n=4m>0\), the even zeta formula and the Bernoulli sign rule
+give \(B_{n+2}=2(n+2)!\,\zeta(n+2)/(2\pi)^{n+2}\)
+\cite{dlmf-zeta,dlmf-bernoulli}. Since \(R(t_*)=\pi\), this yields
+\begin{align}
+ V_{n+1}(t_*)&=\frac{p_{n+1}\pi^{n+2}}{2(n+1)!}
+   =-2(1-2^{-n-2})\zeta(n+2)
+   =-2\sum_{h\ge0}(2h+1)^{-n-2}.
+ \label{eq:odd-series}
+\end{align}
+At the same indices \(J_{n+1}(t_*)=2\cos((n+2)\pi/2)=-2\) and
+\(D_n(t_*)=(1+1/n)V_{n+1}(t_*)\). Thus
+\begin{equation}
+ n\bigl[D_n(t_*)-J_{n+1}(t_*)\bigr]
+ =-2-2(n+1)\sum_{h\ge1}(2h+1)^{-n-2}<-2.
+ \label{eq:midpoint}
+\end{equation}
+The tail is bounded above by the sum over all integers at least three,
+which is at most \(3^{-n-2}+3^{-n-1}/(n+1)\) by integral
+comparison. The left-hand side of \eqref{eq:midpoint} therefore tends
+to \(-2\) along \(n=4m\). This midpoint argument uses the defining
+generating function, the recurrence, and the even zeta formula. It
+establishes the failure independently of the value estimate in
+Theorem~4.
+
+\section{Corrected expansion on moving intervals}
+
+The recurrence \eqref{eq:recurrence} gives the exact identity
+\begin{equation}
+ D_n=(1+1/n)V_{n+1}-(tR/n)V_n .
+ \label{eq:transfer}
+\end{equation}
+In particular, at every prescribed exponent \(\delta>0\) the value
+estimate in Theorem~4 of \cite{geometric} implies
+\begin{equation}
+ D_n(t)-
+ \left[(1+1/n)J_{n+1}(t)-(tR/n)J_n(t)\right]
+ =o(n^{-\delta})
+ \label{eq:repair}
+\end{equation}
+on a symmetric moving interval. To see this, let \(z_n\to-1\) be
+the left endpoints supplied by Theorem~4 at exponent \(\delta\).
+Take \(w_n=\max(z_n,z_{n+1},-1+e^{-n})\) for \(n\ge1\).
+These endpoints still tend to \(-1\), and their symmetric interval
+lies inside both value-estimate intervals for ranks \(n\) and \(n+1\).
+Throughout this interval both \(|t|\) and \(1+t\) lie in
+\([e^{-n},1]\). Consequently \(|\ell|\le n\) and
+\(|tR|/n\le 1+\pi/n\). Both multipliers in \eqref{eq:transfer}
+are uniformly bounded, which proves \eqref{eq:repair}.
+
+The same two terms can be read off on fixed compact intervals from
+the Laurent principal parts printed before Theorem~5 of
+\cite{geometric}. At either pole \(\lambda_\pm=\ell\pm i\pi\)
+the coefficient of \(x^n\) in \((x-\lambda_\pm)^{-2}\) is
+\((n+1)\lambda_\pm^{-n-2}\), and in \((x-\lambda_\pm)^{-1}\)
+it is \(-\lambda_\pm^{-n-1}\). The double pole therefore contributes
+\((1+1/n)J_{n+1}\) after normalization, and the simple pole contributes
+\(-(tR/n)J_n\).
+
+\section{Obstruction at each interior point}
+
+Fix \(t\in(-1,0)\), put \(v=\lambda/R\) and \(A=2v(v-tR)\).
+Theorem~4 at exponent \(2\), together with \eqref{eq:transfer}, gives
+\begin{equation}
+ n\bigl[D_n(t)-J_{n+1}(t)\bigr]
+   =\operatorname{Re}(A v^n)+o(1).
+ \label{eq:phase}
+\end{equation}
+For a direct fixed-point value estimate, subtract the two principal
+parts of the original generating function. The residues at
+\(\ell\pm i\pi\) both equal \(-1/(1+t)\). Cauchy's estimate on
+a circle of radius strictly between \(R\) and \(|\ell+3i\pi|\)
+then gives geometric decay of \(V_n(t)-J_n(t)\).
+
+Here \(|v|=1\) and \(\operatorname{Im}v>0\), so neither \(v\)
+nor \(v^2\) equals one and \(v-tR\ne0\). Geometric summation gives
+zero limiting average for the real oscillation in \eqref{eq:phase}.
+Its square has limiting average \(|A|^2/2\) by
+\((\operatorname{Re}z)^2=(|z|^2+\operatorname{Re}z^2)/2\).
+The bounded oscillation and the vanishing error preserve these
+limits. In particular,
+\[
+ \lim_{N\to\infty}\frac1N\sum_{n=1}^N
+   \bigl(n[D_n(t)-J_{n+1}(t)]\bigr)^2
+   =\frac{|A|^2}{2}
+   =2\bigl[(1-t\ell)^2+\pi^2t^2\bigr]>0 .
+\]
+The printed pointwise order fails throughout \((-1,0)\). The
+fixed-point Cauchy estimates and the geometric-sum denominators can
+also be bounded uniformly on every compact subinterval of \((-1,0)\).
+
+\paragraph{Verification.}
+A nine-module Lean development checks the original Stirling polynomial,
+the exact midpoint coefficients and recurrence, the strict bound
+\eqref{eq:midpoint}, its subsequential limit, and the negation of
+the printed moving-interval statement. The formal moving-interval
+repair takes the value estimate in Theorem~4 of \cite{geometric}
+as an explicit hypothesis. The mean-square formula at arbitrary
+interior points is established by the analytic argument above.
+An independent finite check constructs the Stirling rows and uses
+rational bounds for \(\pi\) to check the strict midpoint inequality
+at \(n=4,8,\ldots,128\).
+
+\paragraph{AI disclosure.}
+ChatGPT Pro identified the Laurent-term discrepancy during an internal
+review, and ChatGPT assisted with the exact midpoint derivation and
+formal verification.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{geometric}
+M.~Bello-Hern\'andez, M.~Benito, \'{O}.~Ciaurri, and E.~Fern\'andez,
+\emph{Asymptotics and zero behaviour of Geometric polynomials},
+\href{https://arxiv.org/abs/2602.15718v2}{arXiv:2602.15718v2},
+29 April 2026. Equations (1), (2), (9), and Theorems 4 and 5.
+
+\bibitem{boyadzhiev}
+Khristo N. Boyadzhiev,
+\emph{Power Series with Binomial Sums and Asymptotic Expansions},
+International Journal of Mathematical Analysis \textbf{8} (2014),
+no.~28, 1389--1414.
+\href{https://doi.org/10.12988/ijma.2014.45126}{doi:10.12988/ijma.2014.45126}.
+\href{https://m-hikari.com/ijma/ijma-2014/ijma-25-28-2014/boyadzhievIJMA25-28-2014.pdf}{Publisher PDF}.
+
+\bibitem{dlmf-zeta}
+NIST Digital Library of Mathematical Functions, equation (25.6.2),
+\url{https://dlmf.nist.gov/25.6.E2}.
+
+\bibitem{dlmf-bernoulli}
+NIST Digital Library of Mathematical Functions, equations (24.2.1)
+and (24.2.2), \url{https://dlmf.nist.gov/24.2.i}.
+\end{thebibliography}
+
+\end{document}
