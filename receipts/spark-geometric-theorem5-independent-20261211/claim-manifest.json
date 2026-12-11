@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "claim_id": "geometric.no-uniform-window",
+  "repository_url": "https://github.com/AlexZander-666/geometric-derivative-midpoint.git",
+  "commit": "cafc228dcdac968a60bb18f214174602b38a9ea9",
+  "project_root": "formal",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "lock_files_sha256": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "eb0e8962a836c6f874d194b3d3512671da7ed3627cc803bb11414b3590bc2860",
+    "lakefile.toml": "6e6dd2ebf7463cbaa8bffd7c8fb1afef571f312a922355305d24624b2523fc7d"
+  },
+  "imports": [
+    "OrderedPartitions.HistoricalClaimChecks"
+  ],
+  "build_targets": [
+    "OrderedPartitions.HistoricalClaimChecks"
+  ],
+  "proof_author_ids": [
+    "Bowen Zuo (named manuscript author, paper/main.tex)",
+    "Research archive (source commit 5f0e69ef1d31f32ef7a56809c392b186b9a22c5c)",
+    "Spark verification (canonical claim commit cafc228dcdac968a60bb18f214174602b38a9ea9)"
+  ],
+  "novelty_status": "KNOWN_FORMALIZATION",
+  "declarations": [
+    {
+      "lean_name": "OrderedPartitions.GeometricMidpoint.ClaimChecks.noUniformWindow",
+      "expected_type": "¬ ∃ w : ℕ → ℝ, (∀ n, w n ∈ Set.Ioo (-1) 0) ∧ Filter.Tendsto w Filter.atTop (nhds (-1)) ∧ ∀ ε : ℝ, 0 < ε → Filter.Eventually (fun n : ℕ => ∀ t ∈ Set.Icc (w n) ((-1) - w n), |(n : ℝ) * OrderedPartitions.GeometricMidpoint.printedError n t| < ε) Filter.atTop",
+      "paper_statement": "Bello-Hernández et al., arXiv:2602.15718v2 Theorem 5, complete negation of uniform little-o for every allowed window; Zuo sections 1–2.",
+      "definition_correspondence": "See SPEC.md and formal/OrderedPartitions/GeometricMidpointBernoulli.lean, GeometricDerivativePrecision.lean, GeometricPrintedStatement.lean, GeometricMidpointStrictLimit.lean and HistoricalClaimChecks.lean. The domain, derivative, real exponent, conjugate modes and scaling must be checked from the original version.",
+      "unresolved_assumptions": []
+    },
+    {
+      "lean_name": "OrderedPartitions.GeometricMidpoint.ClaimChecks.strictMidpoint",
+      "expected_type": "∀ m : ℕ, 0 < m → 4 * (m : ℝ) * OrderedPartitions.GeometricMidpoint.printedError (4 * m) (-(1 / 2)) < -2",
+      "paper_statement": "Zuo section 2 equation (3), all positive multiples of four at the midpoint.",
+      "definition_correspondence": "See SPEC.md and formal/OrderedPartitions/GeometricMidpointBernoulli.lean, GeometricDerivativePrecision.lean, GeometricPrintedStatement.lean, GeometricMidpointStrictLimit.lean and HistoricalClaimChecks.lean. The domain, derivative, real exponent, conjugate modes and scaling must be checked from the original version.",
+      "unresolved_assumptions": []
+    },
+    {
+      "lean_name": "OrderedPartitions.GeometricMidpoint.ClaimChecks.midpointLimit",
+      "expected_type": "Filter.Tendsto (fun m : ℕ => 4 * (m : ℝ) * OrderedPartitions.GeometricMidpoint.printedError (4*m) (-(1/2))) Filter.atTop (nhds (-2))",
+      "paper_statement": "Zuo section 2 following equation (3), limit along all multiples of four.",
+      "definition_correspondence": "See SPEC.md and formal/OrderedPartitions/GeometricMidpointBernoulli.lean, GeometricDerivativePrecision.lean, GeometricPrintedStatement.lean, GeometricMidpointStrictLimit.lean and HistoricalClaimChecks.lean. The domain, derivative, real exponent, conjugate modes and scaling must be checked from the original version.",
+      "unresolved_assumptions": []
+    }
+  ],
+  "novelty_basis": "Public v1.0.0 (2026-11-28), 5f0e69ef1d31f32ef7a56809c392b186b9a22c5c, already contains the substantive Lean proofs and identical paper. S adds only HistoricalClaimChecks.lean. Its direct child V records the same source-cold kernel replay. This edition reviews reproduction of previously published results and asserts no new priority."
+}

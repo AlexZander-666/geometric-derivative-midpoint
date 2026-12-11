@@ -1,0 +1,48 @@
+{
+  "source_commit": "cafc228dcdac968a60bb18f214174602b38a9ea9",
+  "previous_validation_commit": "02735bbadec1a07ef7b1e193e25fdfc980a7436a",
+  "paper_sha256": "2a8aad4319a90bbea76beefa426050c169038757f986a9cea6c4cd64a790d861",
+  "manifest_sha256": "ad08fb62a141261aaf3a63949c359a0db5c2073ab4e88ada87212c6a7ec52e88",
+  "claim_id": "geometric.no-uniform-window",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "declarations": [
+    "OrderedPartitions.GeometricMidpoint.ClaimChecks.noUniformWindow",
+    "OrderedPartitions.GeometricMidpoint.ClaimChecks.strictMidpoint",
+    "OrderedPartitions.GeometricMidpoint.ClaimChecks.midpointLimit"
+  ],
+  "axioms": {
+    "OrderedPartitions.GeometricMidpoint.ClaimChecks.noUniformWindow": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AuditGate.spec_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OrderedPartitions.GeometricMidpoint.ClaimChecks.strictMidpoint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AuditGate.spec_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OrderedPartitions.GeometricMidpoint.ClaimChecks.midpointLimit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AuditGate.spec_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "semantic_review": "Two independent first reviews and subsequent exchange on the same frozen source and note.",
+  "gate_report_sha256": "dbbea2b9e9c85963ab5934ce3ac8559e560cbd04ecf5ddb6ad7d6a833969f78b",
+  "scope": "Reproduction of the published counterexample to Theorem 5, arXiv:2602.15718v2."
+}
