@@ -23,3 +23,7 @@ To rebuild the manuscript, run `bash paper/reproduce.sh` with TeX Live 2026 and 
 ## Version
 
 Version 1.0.0 distributes the 27 November manuscript byte for byte, including the original “Internal review copy” date line. This repository supplies a manifest for the distributed files. The reviewed PDF has SHA-256 `2a8aad4319a90bbea76beefa426050c169038757f986a9cea6c4cd64a790d861`. [Manuscript and software rights](LICENSE-SCOPE.md)
+
+## Fixed-interior formal supplement
+
+The original section 4 mean-square formula now has a Lean proof for each fixed point in the open interval, together with a classification of the specific pole-subtracted analytic germ over all real parameters. [Statements, endpoint conventions and source correspondence](paper/interior-verification.md)

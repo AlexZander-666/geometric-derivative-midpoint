@@ -8,3 +8,21 @@ rev = "0df444a360eaa60ab8c11dca51a86af692955474"
 
 [[lean_lib]]
 name = "OrderedPartitions"
+
+[[lean_lib]]
+name = "GeometricCesaro"
+
+[[lean_lib]]
+name = "GeometricGeneratingSeries"
+
+[[lean_lib]]
+name = "GeometricPoleBound"
+
+[[lean_lib]]
+name = "GeometricSection4"
+
+[[lean_lib]]
+name = "GeometricExtension"
+
+[[lean_lib]]
+name = "GeometricInteriorConsequences"
