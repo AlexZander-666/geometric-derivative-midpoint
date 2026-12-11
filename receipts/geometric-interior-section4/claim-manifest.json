@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "claim_id": "geometric.fixed-interior-mean-square-and-extension",
+  "repository_url": "https://github.com/AlexZander-666/geometric-derivative-midpoint.git",
+  "commit": "51f30e5842a4ddd400a0e7f3e664931fe1f277b5",
+  "project_root": "formal",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "lock_files_sha256": {
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "lake-manifest.json": "eb0e8962a836c6f874d194b3d3512671da7ed3627cc803bb11414b3590bc2860",
+    "lakefile.toml": "caaa27a420f9562f7f2eca210ef2bad16529f69587c36b6212265cb472599041"
+  },
+  "imports": [
+    "GeometricInteriorConsequences"
+  ],
+  "build_targets": [
+    "GeometricCesaro",
+    "GeometricExtension",
+    "GeometricGeneratingSeries",
+    "GeometricInteriorConsequences",
+    "GeometricPoleBound",
+    "GeometricSection4",
+    "OrderedPartitions.GeometricDerivativePrecision",
+    "OrderedPartitions.GeometricDerivativeRepair",
+    "OrderedPartitions.GeometricEulerBernoulliSeries",
+    "OrderedPartitions.GeometricMidpointBernoulli",
+    "OrderedPartitions.GeometricMidpointOddSum",
+    "OrderedPartitions.GeometricMidpointStrictLimit",
+    "OrderedPartitions.GeometricOriginalRepair",
+    "OrderedPartitions.GeometricPrintedStatement",
+    "OrderedPartitions.GeometricUniformMidpointObstruction",
+    "OrderedPartitions.HistoricalClaimChecks"
+  ],
+  "proof_author_ids": [
+    "Bowen Zuo (author of the existing manuscript and paper proof)",
+    "Spark AI-assisted formalization of the section 4 analytic argument (GeometricCesaro through GeometricInteriorConsequences)"
+  ],
+  "novelty_status": "KNOWN_FORMALIZATION",
+  "novelty_basis": "The same fixed-interior mathematical limit appears in section 4 of the already published 2026-11-28 note at v1.0.0 and Zenodo 10.5281/zenodo.24630680. The checked public tag and public audit head contain no Lean declaration giving that limit or classifying this totalized germ. This supplement supplies proof code for the prior formula, gives the exact parameter classification of the specified auxiliary germ and claims no mathematical priority.",
+  "declarations": [
+    {
+      "lean_name": "OrderedPartitions.GeometricMidpoint.tendsto_printedError_sq_mean_interior",
+      "expected_type": "∀ t : ℝ, -1 < t → t < 0 → Filter.Tendsto (fun N : ℕ => (N : ℝ)⁻¹ * (Finset.range N).sum (fun k : ℕ => (((k+1 : ℕ) : ℝ) * OrderedPartitions.GeometricMidpoint.printedError (k+1) t)^2)) Filter.atTop (nhds (2 * ((1 - t * OrderedPartitions.GeometricMidpoint.logRatio t)^2 + Real.pi^2 * t^2)))",
+      "paper_statement": "Zuo section 4 final display, fixed t and all positive row indices.",
+      "definition_correspondence": "Range N evaluates the summand at k+1. See printedError in GeometricPrintedStatement and supplement for ordinary derivative, factorial, real exponent, conjugate pair and row indexing.",
+      "unresolved_assumptions": []
+    },
+    {
+      "lean_name": "OrderedPartitions.GeometricMidpoint.interior_mean_square_pos",
+      "expected_type": "∀ t : ℝ, t < 0 → 0 < 2 * ((1 - t * OrderedPartitions.GeometricMidpoint.logRatio t)^2 + Real.pi^2 * t^2)",
+      "paper_statement": "The strict sign in section 4, for every strict interior point. The source positivity lemma holds for all t<0.",
+      "definition_correspondence": "The positivity expression is the same literal constant used in the mean-square theorem.",
+      "unresolved_assumptions": []
+    },
+    {
+      "lean_name": "OrderedPartitions.GeometricMidpoint.printedError_not_littleO_interior",
+      "expected_type": "∀ t : ℝ, -1 < t → t < 0 → ¬ Filter.Tendsto (fun n : ℕ => (n : ℝ)*OrderedPartitions.GeometricMidpoint.printedError n t) Filter.atTop (nhds 0)",
+      "paper_statement": "Zuo section 4, printed pointwise order fails throughout the open interval.",
+      "definition_correspondence": "The remainder E_n is o(1/n) iff n E_n tends to zero. The extension witness discharges the fixed-point value-estimate premise.",
+      "unresolved_assumptions": []
+    },
+    {
+      "lean_name": "OrderedPartitions.GeometricMidpoint.hasPoleSubtractedExtension_iff",
+      "expected_type": "∀ t : ℝ, (∃ (r : NNReal) (H : ℂ → ℂ), OrderedPartitions.GeometricMidpoint.poleRadius t < (r : ℝ) ∧ DifferentiableOn ℂ H (Metric.closedBall 0 (r : ℝ)) ∧ Filter.Eventually (fun z : ℂ => H z = OrderedPartitions.GeometricMidpoint.poleSubtractedGF t z) (nhds 0)) ↔ -1 ≤ t ∧ t < 0",
+      "paper_statement": "Supplement, the specified analytic germ, all real t including both exceptional endpoints.",
+      "definition_correspondence": "The existential uses a disk strictly larger than R, a closed-disk derivative and germ equality at zero. The inverse and log conventions on exceptional inputs are explicit in the supplement and encoded in the underlying definitions.",
+      "unresolved_assumptions": []
+    }
+  ]
+}

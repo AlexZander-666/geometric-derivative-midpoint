@@ -1,0 +1,235 @@
+{
+  "status": "MECHANICAL_PASS",
+  "source_commit": "51f30e5842a4ddd400a0e7f3e664931fe1f277b5",
+  "source_parent": "453c6f5af6c90093ba4d00d0b79f09a98d9008cd",
+  "claim_id": "geometric.fixed-interior-mean-square-and-extension",
+  "manifest_sha256": "b909740d9e2d36f122f1daf162976411681815af3172e97d43d8849627e377d8",
+  "paper_sha256": "2a8aad4319a90bbea76beefa426050c169038757f986a9cea6c4cd64a790d861",
+  "supplement_sha256": "648a93eb11b2c3c00f0b7340e7295864bb57317a15ec5ad6e45e8c6eb8b414c7",
+  "started_at_utc": "2026-12-11T12:59:31Z",
+  "finished_at_utc": "2026-12-11T13:00:23Z",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "lean_version": "Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "source_cold": true,
+  "source_files": [
+    {
+      "path": "GeometricCesaro.lean",
+      "sha256": "f5145dd2632e3aa52c3a91d6f5b5dcbd71fd1fb6c7cac8422a9017c113d388bd"
+    },
+    {
+      "path": "GeometricExtension.lean",
+      "sha256": "52808c8970d43e56e6865a048f1d888f059afb1a9642ab64fb2c384d404a24da"
+    },
+    {
+      "path": "GeometricGeneratingSeries.lean",
+      "sha256": "c41ffada9268330d27b498105fe8d6b566a6ab4380563bd88e70b38fdc3b15ab"
+    },
+    {
+      "path": "GeometricInteriorConsequences.lean",
+      "sha256": "a89c44a0160351d1891d0c36c2865edab9566653f6952daea7d9aeae58963209"
+    },
+    {
+      "path": "GeometricPoleBound.lean",
+      "sha256": "cc8116253f52d20fe620eaa21ee48554760360960a3475bb3fcb873b6fcc7fef"
+    },
+    {
+      "path": "GeometricSection4.lean",
+      "sha256": "41cfdb0abe67ca2a5597a3c8214b3e3f2f3ac6b8f205e16c2ef3de695456a852"
+    },
+    {
+      "path": "OrderedPartitions/GeometricDerivativePrecision.lean",
+      "sha256": "9a01eddf77ac5ed8874089566ad07f61ef6d2f3084d9d9bd1501e8facf47075d"
+    },
+    {
+      "path": "OrderedPartitions/GeometricDerivativeRepair.lean",
+      "sha256": "10065fcc126f2647aa4c0629a125ec1021eee694748e304caca6789583786843"
+    },
+    {
+      "path": "OrderedPartitions/GeometricEulerBernoulliSeries.lean",
+      "sha256": "bb4b168f469b37896717fefd6baeb7fb628cdb6a9582e81549eba8347a212771"
+    },
+    {
+      "path": "OrderedPartitions/GeometricMidpointBernoulli.lean",
+      "sha256": "a0d9868596722409d07de8dd6ed47fc6fceb03f8ecf7b66bdee0fb16696cb409"
+    },
+    {
+      "path": "OrderedPartitions/GeometricMidpointOddSum.lean",
+      "sha256": "893e433d2f7486ef1b80e18221f258ec8c352ac452d5686ed77f1d0d8bf69d5d"
+    },
+    {
+      "path": "OrderedPartitions/GeometricMidpointStrictLimit.lean",
+      "sha256": "7b796ef87a16a58c1999039457acfb618e67fbe1c2b287ce6448123972a3ad75"
+    },
+    {
+      "path": "OrderedPartitions/GeometricOriginalRepair.lean",
+      "sha256": "d4350695ad096b790730f7ea5c3d6cfef4bfed5cc780364276da9870403e6f25"
+    },
+    {
+      "path": "OrderedPartitions/GeometricPrintedStatement.lean",
+      "sha256": "c3af45a7a7677ed3a8a0cd6bdc5050dec66ffc1fa0196ae4b9085c77900a0fbe"
+    },
+    {
+      "path": "OrderedPartitions/GeometricUniformMidpointObstruction.lean",
+      "sha256": "3b658090f0b291a417a2d06dc4fc38155f1d4174c215277d3b47ae4f76753c75"
+    },
+    {
+      "path": "OrderedPartitions/HistoricalClaimChecks.lean",
+      "sha256": "522a39d9a7f352b8a28b06fb6c3826177cdce07a14c0da05e9c22d2fc2af93ca"
+    }
+  ],
+  "dependencies": [
+    {
+      "name": "mathlib",
+      "path": ".lake/packages/mathlib",
+      "commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+      "clean": true
+    },
+    {
+      "name": "plausible",
+      "path": ".lake/packages/plausible",
+      "commit": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+      "clean": true
+    },
+    {
+      "name": "LeanSearchClient",
+      "path": ".lake/packages/LeanSearchClient",
+      "commit": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+      "clean": true
+    },
+    {
+      "name": "importGraph",
+      "path": ".lake/packages/importGraph",
+      "commit": "16f02aa7642864af59f1ff0e384a015994db9118",
+      "clean": true
+    },
+    {
+      "name": "proofwidgets",
+      "path": ".lake/packages/proofwidgets",
+      "commit": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+      "clean": true
+    },
+    {
+      "name": "aesop",
+      "path": ".lake/packages/aesop",
+      "commit": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+      "clean": true
+    },
+    {
+      "name": "Qq",
+      "path": ".lake/packages/Qq",
+      "commit": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+      "clean": true
+    },
+    {
+      "name": "batteries",
+      "path": ".lake/packages/batteries",
+      "commit": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+      "clean": true
+    },
+    {
+      "name": "Cli",
+      "path": ".lake/packages/Cli",
+      "commit": "6130a47896ce867c6a4a55373441e59e565bad0f",
+      "clean": true
+    }
+  ],
+  "cache_scope": "Project outputs absent initially. Clean, pinned third-party Git checkouts and precompiled dependency libraries were reused. A Landlock write filter protects the external dependency libraries.",
+  "actual_cgroup": {
+    "cpu_max": "100000 100000",
+    "memory_max_bytes": 2684354560,
+    "verification_slots": 1
+  },
+  "commands": [
+    {
+      "exit_code": 0,
+      "seconds": 0.007,
+      "log_file": "git-head.log",
+      "log_sha256": "38fcebe5ff065852344ba1ab325d64eb561d75ee66b8ca6d5a313bc349f7dfb4"
+    },
+    {
+      "exit_code": 0,
+      "seconds": 0.004,
+      "log_file": "git-status.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit_code": 0,
+      "seconds": 1.318,
+      "log_file": "lean-version.log",
+      "log_sha256": "0110641c723d5ff89249b4eea2e67e3ddb9b6fb97d5849563c7a5f60742350cf"
+    },
+    {
+      "exit_code": 0,
+      "seconds": 46.937,
+      "log_file": "build.log",
+      "log_sha256": "27157ffea1600fc7b5d364319474f9cb4e98abfc71eced9dd5829acd48a6cfb7"
+    },
+    {
+      "exit_code": 0,
+      "seconds": 2.75,
+      "log_file": "spec-and-axioms.log",
+      "log_sha256": "ea1e6d0f0d816f6c750d2766e5c854513592386bd5248913678cb1452e5bac8f"
+    },
+    {
+      "exit_code": 0,
+      "seconds": 0.004,
+      "log_file": "git-final-status.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "exit_code": 0,
+      "seconds": 0.005,
+      "log_file": "git-final-head.log",
+      "log_sha256": "38fcebe5ff065852344ba1ab325d64eb561d75ee66b8ca6d5a313bc349f7dfb4"
+    }
+  ],
+  "transitive_axioms": {
+    "OrderedPartitions.GeometricMidpoint.tendsto_printedError_sq_mean_interior": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AuditGate.spec_0": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OrderedPartitions.GeometricMidpoint.interior_mean_square_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AuditGate.spec_1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OrderedPartitions.GeometricMidpoint.printedError_not_littleO_interior": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AuditGate.spec_2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OrderedPartitions.GeometricMidpoint.hasPoleSubtractedExtension_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AuditGate.spec_3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "spec_and_axioms_log": "ea1e6d0f0d816f6c750d2766e5c854513592386bd5248913678cb1452e5bac8f",
+  "audit_source": "a339c82fbb4d133194758e850378b27bd8437f9aea866849437ec592a048c6e1",
+  "full_declaration_type_checked": true,
+  "cold_gate_report_sha256": "186c204225e1c73fceebf890de0607e47a951c87127ec0d067093d3fed633a25",
+  "frozen_zip_sha256": "0ec7e899df14417a71953b2f9d1f06e846133af3590c6ac13baef0b26d6c5b73",
+  "novelty": "KNOWN_FORMALIZATION",
+  "semantic_review_state": "Separate same-edition independent review is required for publication."
+}

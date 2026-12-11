@@ -1,0 +1,92 @@
+GATE_TYPE_MATCH:OrderedPartitions.GeometricMidpoint.tendsto_printedError_sq_mean_interior:AuditGate.spec_0
+OrderedPartitions.GeometricMidpoint.tendsto_printedError_sq_mean_interior : ∀ (t : Real),
+  @LT.lt.{0} Real Real.instLT
+      (@Neg.neg.{0} Real Real.instNeg (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))) t →
+    @LT.lt.{0} Real Real.instLT t (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) →
+      @Filter.Tendsto.{0, 0} Nat Real
+        (OrderedPartitions.GeometricMidpoint.positiveCesaro fun n =>
+          @HPow.hPow.{0, 0, 0} Real Nat Real
+            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+            (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+              (@Nat.cast.{0} Real Real.instNatCast n) (OrderedPartitions.GeometricMidpoint.printedError n t))
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+        (@Filter.atTop.{0} Nat Nat.instPreorder)
+        (@nhds.{0} Real
+          (@UniformSpace.toTopologicalSpace.{0} Real
+            (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+            (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))
+            (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+              (@HPow.hPow.{0, 0, 0} Real Nat Real
+                (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+                (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+                  (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+                  (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) t
+                    (OrderedPartitions.GeometricMidpoint.logRatio t)))
+                (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+              (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+                (@HPow.hPow.{0, 0, 0} Real Nat Real
+                  (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) Real.pi
+                  (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+                (@HPow.hPow.{0, 0, 0} Real Nat Real
+                  (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) t
+                  (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))))))
+'OrderedPartitions.GeometricMidpoint.tendsto_printedError_sq_mean_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditGate.spec_0' depends on axioms: [propext, Classical.choice, Quot.sound]
+GATE_TYPE_MATCH:OrderedPartitions.GeometricMidpoint.interior_mean_square_pos:AuditGate.spec_1
+OrderedPartitions.GeometricMidpoint.interior_mean_square_pos : ∀ (t : Real),
+  @LT.lt.{0} Real Real.instLT t (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) →
+    @LT.lt.{0} Real Real.instLT (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))
+      (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+        (@OfNat.ofNat.{0} Real (nat_lit 2) (@instOfNatAtLeastTwo.{0} Real (nat_lit 2) Real.instNatCast ⋯))
+        (@HAdd.hAdd.{0, 0, 0} Real Real Real (@instHAdd.{0} Real Real.instAdd)
+          (@HPow.hPow.{0, 0, 0} Real Nat Real
+            (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid)))
+            (@HSub.hSub.{0, 0, 0} Real Real Real (@instHSub.{0} Real Real.instSub)
+              (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))
+              (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul) t
+                (OrderedPartitions.GeometricMidpoint.logRatio t)))
+            (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+          (@HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+            (@HPow.hPow.{0, 0, 0} Real Nat Real
+              (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) Real.pi
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2))))
+            (@HPow.hPow.{0, 0, 0} Real Nat Real
+              (@instHPow.{0, 0} Real Nat (@NPow.toPow.{0} Real (@Monoid.toNPow.{0} Real Real.instMonoid))) t
+              (@OfNat.ofNat.{0} Nat (nat_lit 2) (instOfNatNat (nat_lit 2)))))))
+'OrderedPartitions.GeometricMidpoint.interior_mean_square_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditGate.spec_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+GATE_TYPE_MATCH:OrderedPartitions.GeometricMidpoint.printedError_not_littleO_interior:AuditGate.spec_2
+OrderedPartitions.GeometricMidpoint.printedError_not_littleO_interior : ∀ (t : Real),
+  @LT.lt.{0} Real Real.instLT
+      (@Neg.neg.{0} Real Real.instNeg (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))) t →
+    @LT.lt.{0} Real Real.instLT t (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero)) →
+      Not
+        (@Filter.Tendsto.{0, 0} Nat Real
+          (fun n =>
+            @HMul.hMul.{0, 0, 0} Real Real Real (@instHMul.{0} Real Real.instMul)
+              (@Nat.cast.{0} Real Real.instNatCast n) (OrderedPartitions.GeometricMidpoint.printedError n t))
+          (@Filter.atTop.{0} Nat Nat.instPreorder)
+          (@nhds.{0} Real
+            (@UniformSpace.toTopologicalSpace.{0} Real
+              (@PseudoMetricSpace.toUniformSpace.{0} Real Real.pseudoMetricSpace))
+            (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+'OrderedPartitions.GeometricMidpoint.printedError_not_littleO_interior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditGate.spec_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+GATE_TYPE_MATCH:OrderedPartitions.GeometricMidpoint.hasPoleSubtractedExtension_iff:AuditGate.spec_3
+OrderedPartitions.GeometricMidpoint.hasPoleSubtractedExtension_iff : ∀ (t : Real),
+  Iff (OrderedPartitions.GeometricMidpoint.HasPoleSubtractedExtension t)
+    (And
+      (@LE.le.{0} Real Real.instLE
+        (@Neg.neg.{0} Real Real.instNeg (@OfNat.ofNat.{0} Real (nat_lit 1) (@One.toOfNat1.{0} Real Real.instOne))) t)
+      (@LT.lt.{0} Real Real.instLT t (@OfNat.ofNat.{0} Real (nat_lit 0) (@Zero.toOfNat0.{0} Real Real.instZero))))
+'OrderedPartitions.GeometricMidpoint.hasPoleSubtractedExtension_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'AuditGate.spec_3' depends on axioms: [propext, Classical.choice, Quot.sound]
