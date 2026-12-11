@@ -1,0 +1,19 @@
+Running as unit: spark-history-geometric-kernel.scope; invocation ID: 11782eaf08e54586a4d32043ec354253
+2026-12-11T02:49:43.500978+00:00 ['OrderedPartitions.GeometricUniformMidpointObstruction', 'OrderedPartitions.GeometricMidpointOddSum', 'OrderedPartitions.GeometricEulerBernoulliSeries', 'OrderedPartitions.GeometricMidpointBernoulli', 'OrderedPartitions.GeometricDerivativePrecision', 'OrderedPartitions.GeometricPrintedStatement', 'OrderedPartitions.GeometricMidpointStrictLimit', 'OrderedPartitions.HistoricalClaimChecks']
+lake env leanchecker --verbose OrderedPartitions.GeometricUniformMidpointObstruction
+replaying OrderedPartitions.GeometricUniformMidpointObstruction
+lake env leanchecker --verbose OrderedPartitions.GeometricMidpointOddSum
+replaying OrderedPartitions.GeometricMidpointOddSum
+lake env leanchecker --verbose OrderedPartitions.GeometricEulerBernoulliSeries
+replaying OrderedPartitions.GeometricEulerBernoulliSeries
+lake env leanchecker --verbose OrderedPartitions.GeometricMidpointBernoulli
+replaying OrderedPartitions.GeometricMidpointBernoulli
+lake env leanchecker --verbose OrderedPartitions.GeometricDerivativePrecision
+replaying OrderedPartitions.GeometricDerivativePrecision
+lake env leanchecker --verbose OrderedPartitions.GeometricPrintedStatement
+replaying OrderedPartitions.GeometricPrintedStatement
+lake env leanchecker --verbose OrderedPartitions.GeometricMidpointStrictLimit
+replaying OrderedPartitions.GeometricMidpointStrictLimit
+lake env leanchecker --verbose OrderedPartitions.HistoricalClaimChecks
+replaying OrderedPartitions.HistoricalClaimChecks
+2026-12-11T02:50:18.842352+00:00

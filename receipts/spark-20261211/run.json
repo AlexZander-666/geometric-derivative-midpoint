@@ -1,0 +1,122 @@
+{
+  "schema": "spark-local-lean-v1",
+  "run_id": "spark-geometric-20261211T024816Z",
+  "host": "spark-8f40",
+  "arch": "aarch64",
+  "source_repo": "AlexZander-666/geometric-derivative-midpoint",
+  "source_commit": "cafc228dcdac968a60bb18f214174602b38a9ea9",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "dependency_commits": {
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+    "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+  },
+  "project_source_sha256": {
+    "formal/OrderedPartitions/GeometricUniformMidpointObstruction.lean": "3b658090f0b291a417a2d06dc4fc38155f1d4174c215277d3b47ae4f76753c75",
+    "formal/OrderedPartitions/GeometricMidpointOddSum.lean": "893e433d2f7486ef1b80e18221f258ec8c352ac452d5686ed77f1d0d8bf69d5d",
+    "formal/OrderedPartitions/GeometricEulerBernoulliSeries.lean": "bb4b168f469b37896717fefd6baeb7fb628cdb6a9582e81549eba8347a212771",
+    "formal/OrderedPartitions/GeometricMidpointBernoulli.lean": "a0d9868596722409d07de8dd6ed47fc6fceb03f8ecf7b66bdee0fb16696cb409",
+    "formal/OrderedPartitions/GeometricDerivativePrecision.lean": "9a01eddf77ac5ed8874089566ad07f61ef6d2f3084d9d9bd1501e8facf47075d",
+    "formal/OrderedPartitions/GeometricPrintedStatement.lean": "c3af45a7a7677ed3a8a0cd6bdc5050dec66ffc1fa0196ae4b9085c77900a0fbe",
+    "formal/OrderedPartitions/GeometricMidpointStrictLimit.lean": "7b796ef87a16a58c1999039457acfb618e67fbe1c2b287ce6448123972a3ad75",
+    "formal/OrderedPartitions/HistoricalClaimChecks.lean": "522a39d9a7f352b8a28b06fb6c3826177cdce07a14c0da05e9c22d2fc2af93ca",
+    "formal/lake-manifest.json": "eb0e8962a836c6f874d194b3d3512671da7ed3627cc803bb11414b3590bc2860",
+    "formal/lakefile.toml": "6e6dd2ebf7463cbaa8bffd7c8fb1afef571f312a922355305d24624b2523fc7d",
+    "formal/lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "paper/main.tex": "0c34f0c74c00e70240b0bfadd4f1720b280cbaa23638d8142a41a65cc92e69ab"
+  },
+  "claims": [
+    {
+      "claim_id": "geometric.midpoint-strict",
+      "natural_statement": "At t=-1/2 the normalized derivative error of Theorem 5 times 4m is strictly less than -2 for every positive natural m.",
+      "statement_hash": "531b6f50ba7ea7926ec127fa3e94e920f35f2097903410659df1e65b97da8e96",
+      "canonical_declaration": "OrderedPartitions.GeometricMidpoint.ClaimChecks.StrictMidpoint",
+      "proof_declaration": "OrderedPartitions.GeometricMidpoint.ClaimChecks.strictMidpoint",
+      "lean_file": "formal/OrderedPartitions/HistoricalClaimChecks.lean",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem_parameters": "none beyond the original quantifiers in CanonicalClaim"
+    },
+    {
+      "claim_id": "geometric.midpoint-limit",
+      "natural_statement": "At t=-1/2 the normalized derivative error of Theorem 5 times n tends to -2 along n=4m as m tends to infinity.",
+      "statement_hash": "ea52330283844ac177d57190be0e9006f73dc034f2d27f1c281b7945bc507263",
+      "canonical_declaration": "OrderedPartitions.GeometricMidpoint.ClaimChecks.MidpointLimit",
+      "proof_declaration": "OrderedPartitions.GeometricMidpoint.ClaimChecks.midpointLimit",
+      "lean_file": "formal/OrderedPartitions/HistoricalClaimChecks.lean",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem_parameters": "none beyond the original quantifiers in CanonicalClaim"
+    },
+    {
+      "claim_id": "geometric.no-uniform-window",
+      "natural_statement": "No real window sequence in (-1,0) tending to -1 makes the printed derivative remainder uniformly little-o(1/n) on the specified symmetric intervals.",
+      "statement_hash": "53d065251d3602bbae796676c9fcb23ebcba1452bfceb2a0eafb369c20ac9f19",
+      "canonical_declaration": "OrderedPartitions.GeometricMidpoint.ClaimChecks.NoUniformWindow",
+      "proof_declaration": "OrderedPartitions.GeometricMidpoint.ClaimChecks.noUniformWindow",
+      "lean_file": "formal/OrderedPartitions/HistoricalClaimChecks.lean",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "theorem_parameters": "none beyond the original quantifiers in CanonicalClaim"
+    }
+  ],
+  "original_statement": "https://arxiv.org/html/2602.15718v2#S3.Thmtheorem5",
+  "manuscript": "paper/main.tex sections 1-2, equation (3)",
+  "definition_bridge": "geometricPolynomial is the factorial-weighted Stirling sum. realPolynomial maps coefficients to the reals. printedError uses the ordinary real derivative, the conjugate phase and the exponent and normalization of v2 Theorem 5. scaled_printedError equates the printed expression to the residual used in the proof.",
+  "external_computational_certificate": {
+    "status": "PASS",
+    "depends_on_external_certificate": false,
+    "inspection": "Eight project source modules inspected in the import closure. Arithmetic and analytic identities are kernel proofs over the original Stirling polynomial. No external certificate generator, table, or executable is imported."
+  },
+  "clean_build": true,
+  "starting_state": "New detached checkout of S, no .lake/build, matching clean third-party git revisions and cached dependencies from the locked manifest.",
+  "project_module_count": 8,
+  "local_replay_modules": [
+    "OrderedPartitions.GeometricUniformMidpointObstruction",
+    "OrderedPartitions.GeometricMidpointOddSum",
+    "OrderedPartitions.GeometricEulerBernoulliSeries",
+    "OrderedPartitions.GeometricMidpointBernoulli",
+    "OrderedPartitions.GeometricDerivativePrecision",
+    "OrderedPartitions.GeometricPrintedStatement",
+    "OrderedPartitions.GeometricMidpointStrictLimit",
+    "OrderedPartitions.HistoricalClaimChecks"
+  ],
+  "start": "2026-12-11T02:48:16+00:00",
+  "completed": "2026-12-11T02:50:18.842352+00:00",
+  "commands": [
+    "lake build OrderedPartitions.HistoricalClaimChecks",
+    "lake env lean -DwarningAsError=true OrderedPartitions/HistoricalClaimChecks.lean",
+    "lake env leanchecker --verbose OrderedPartitions.HistoricalClaimChecks",
+    "lake env leanchecker --verbose OrderedPartitions.GeometricUniformMidpointObstruction",
+    "lake env leanchecker --verbose OrderedPartitions.GeometricMidpointOddSum",
+    "lake env leanchecker --verbose OrderedPartitions.GeometricEulerBernoulliSeries",
+    "lake env leanchecker --verbose OrderedPartitions.GeometricMidpointBernoulli",
+    "lake env leanchecker --verbose OrderedPartitions.GeometricDerivativePrecision",
+    "lake env leanchecker --verbose OrderedPartitions.GeometricPrintedStatement",
+    "lake env leanchecker --verbose OrderedPartitions.GeometricMidpointStrictLimit",
+    "lake env leanchecker --verbose OrderedPartitions.HistoricalClaimChecks"
+  ],
+  "exit_code": 0,
+  "build_log": "receipts/spark-20261211/build.log",
+  "build_log_sha256": "34513081009ef871677cd90652897e206eb3132eaa4213d3e879ef3ba7a78028",
+  "kernel_log": "receipts/spark-20261211/closure.log",
+  "kernel_log_sha256": "41ad497b5dfb4d6866ef2de57b0a5f2e2e7da97797e4b06eabd5c66465cf7310",
+  "review_scope": "Local kernel verification of these three historical claims. No new manuscript release or journal submission.",
+  "release_status": "PUBLICATION_BLOCKED"
+}

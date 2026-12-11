@@ -1,0 +1,107 @@
+Running as unit: spark-history-geometric-run2.scope; invocation ID: 4c92811babbd443191a78e14fe84f0a4
+2026-12-11T02:48:16+00:00
+cafc228dcdac968a60bb18f214174602b38a9ea9
+Lean (version 4.33.1, aarch64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ℹ [3534/3541] Built OrderedPartitions.GeometricEulerBernoulliSeries (11s)
+info: OrderedPartitions/GeometricEulerBernoulliSeries.lean:52:0: 'OrderedPartitions.GeometricMidpoint.X_mul_eq_bernoulli_sub_rescale' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricEulerBernoulliSeries.lean:53:0: 'OrderedPartitions.GeometricMidpoint.coeff_mul_factorial_of_mul_exp_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3535/3541] Built OrderedPartitions.GeometricUniformMidpointObstruction (11s)
+info: OrderedPartitions/GeometricUniformMidpointObstruction.lean:36:0: 'OrderedPartitions.GeometricUniform.phase_midpoint_four_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricUniformMidpointObstruction.lean:37:0: 'OrderedPartitions.GeometricUniform.no_moving_uniform_of_midpoint_subsequence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3536/3541] Built OrderedPartitions.GeometricMidpointOddSum (11s)
+info: OrderedPartitions/GeometricMidpointOddSum.lean:73:0: 'OrderedPartitions.GeometricMidpoint.normalized_bernoulli_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricMidpointOddSum.lean:74:0: 'OrderedPartitions.GeometricMidpoint.midpoint_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricMidpointOddSum.lean:75:0: 'OrderedPartitions.GeometricMidpoint.midpoint_eq_odd_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricMidpointOddSum.lean:76:0: 'OrderedPartitions.GeometricMidpoint.midpoint_le_neg_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricMidpointOddSum.lean:77:0: 'OrderedPartitions.GeometricMidpoint.scaled_error_le_neg_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3537/3541] Built OrderedPartitions.GeometricMidpointBernoulli (2.6s)
+info: OrderedPartitions/GeometricMidpointBernoulli.lean:172:0: 'OrderedPartitions.GeometricMidpoint.coeff_geometricPolynomial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricMidpointBernoulli.lean:173:0: 'OrderedPartitions.GeometricMidpoint.geometricPolynomial_succ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricMidpointBernoulli.lean:174:0: 'OrderedPartitions.GeometricMidpoint.derivative_eval_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricMidpointBernoulli.lean:175:0: 'OrderedPartitions.GeometricMidpoint.coeff_exp_sub_one_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricMidpointBernoulli.lean:176:0: 'OrderedPartitions.GeometricMidpoint.midpointSeries_mul_exp_add_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricMidpointBernoulli.lean:177:0: 'OrderedPartitions.GeometricMidpoint.eval_geometricPolynomial_midpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3538/3541] Built OrderedPartitions.GeometricDerivativePrecision (2.5s)
+info: OrderedPartitions/GeometricDerivativePrecision.lean:105:0: 'OrderedPartitions.GeometricMidpoint.midpoint_residual_le_neg_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricDerivativePrecision.lean:106:0: 'OrderedPartitions.GeometricMidpoint.theorem_five_printed_rate_fails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricDerivativePrecision.lean:107:0: 'OrderedPartitions.GeometricMidpoint.residual_from_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricDerivativePrecision.lean:108:0: 'OrderedPartitions.GeometricMidpoint.realMode_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricDerivativePrecision.lean:109:0: 'OrderedPartitions.GeometricMidpoint.midpoint_residual_of_coefficients' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3539/3541] Built OrderedPartitions.GeometricPrintedStatement (2.1s)
+info: OrderedPartitions/GeometricPrintedStatement.lean:43:0: 'OrderedPartitions.GeometricMidpoint.cast_realMode' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricPrintedStatement.lean:44:0: 'OrderedPartitions.GeometricMidpoint.scaled_printedError' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrderedPartitions/GeometricPrintedStatement.lean:45:0: 'OrderedPartitions.GeometricMidpoint.geometric_derivative_theorem_five_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3540/3541] Built OrderedPartitions.GeometricMidpointStrictLimit (2.2s)
+info: OrderedPartitions/GeometricMidpointStrictLimit.lean:97:0: 'OrderedPartitions.GeometricMidpoint.scaled_printed_error_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricMidpointStrictLimit.lean:98:0: 'OrderedPartitions.GeometricMidpoint.scaled_printed_error_lt_neg_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/GeometricMidpointStrictLimit.lean:99:0: 'OrderedPartitions.GeometricMidpoint.tendsto_scaled_printed_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3541/3541] Built OrderedPartitions.HistoricalClaimChecks (2.8s)
+info: OrderedPartitions/HistoricalClaimChecks.lean:28:0: def OrderedPartitions.GeometricMidpoint.ClaimChecks.StrictMidpoint : Prop :=
+∀ (m : ℕ), 0 < m → 4 * ↑m * printedError (4 * m) (-(1 / 2)) < -2
+info: OrderedPartitions/HistoricalClaimChecks.lean:29:0: def OrderedPartitions.GeometricMidpoint.ClaimChecks.MidpointLimit : Prop :=
+Tendsto (fun m => 4 * ↑m * printedError (4 * m) (-(1 / 2))) atTop (𝓝 (-2))
+info: OrderedPartitions/HistoricalClaimChecks.lean:30:0: def OrderedPartitions.GeometricMidpoint.ClaimChecks.NoUniformWindow : Prop :=
+¬∃ w,
+    (∀ (n : ℕ), w n ∈ Ioo (-1) 0) ∧
+      Tendsto w atTop (𝓝 (-1)) ∧
+        ∀ (ε : ℝ), 0 < ε → ∀ᶠ (n : ℕ) in atTop, ∀ t ∈ Icc (w n) (-1 - w n), |↑n * printedError n t| < ε
+info: OrderedPartitions/HistoricalClaimChecks.lean:31:0: 'OrderedPartitions.GeometricMidpoint.ClaimChecks.strictMidpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/HistoricalClaimChecks.lean:32:0: 'OrderedPartitions.GeometricMidpoint.ClaimChecks.midpointLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrderedPartitions/HistoricalClaimChecks.lean:33:0: 'OrderedPartitions.GeometricMidpoint.ClaimChecks.noUniformWindow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (3541 jobs).
+def OrderedPartitions.GeometricMidpoint.ClaimChecks.StrictMidpoint : Prop :=
+∀ (m : ℕ), 0 < m → 4 * ↑m * printedError (4 * m) (-(1 / 2)) < -2
+def OrderedPartitions.GeometricMidpoint.ClaimChecks.MidpointLimit : Prop :=
+Tendsto (fun m => 4 * ↑m * printedError (4 * m) (-(1 / 2))) atTop (𝓝 (-2))
+def OrderedPartitions.GeometricMidpoint.ClaimChecks.NoUniformWindow : Prop :=
+¬∃ w,
+    (∀ (n : ℕ), w n ∈ Ioo (-1) 0) ∧
+      Tendsto w atTop (𝓝 (-1)) ∧
+        ∀ (ε : ℝ), 0 < ε → ∀ᶠ (n : ℕ) in atTop, ∀ t ∈ Icc (w n) (-1 - w n), |↑n * printedError n t| < ε
+'OrderedPartitions.GeometricMidpoint.ClaimChecks.strictMidpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OrderedPartitions.GeometricMidpoint.ClaimChecks.midpointLimit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'OrderedPartitions.GeometricMidpoint.ClaimChecks.noUniformWindow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying OrderedPartitions.HistoricalClaimChecks
+2026-12-11T02:48:49+00:00
